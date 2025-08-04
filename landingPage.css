@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  font-family: 'Helvetica Neue', sans-serif;
+  height: 100%;
+  background: url('Prac11.png') no-repeat center bottom;
+  background-size: cover;
+}
+
+.hero {
+  padding: 60px 40px;
+  max-width: 700px;
+}
+
+h1 {
+  font-size: 3.5rem;
+  letter-spacing: 0.2rem;
+  font-weight: bold;
+  color: #111;
+  line-height: 1.2;
+}
+
+.description {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 20px 0;
+  color: #111;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #035f6b;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.about-box {
+  background-color: #3b5f66;
+  color: #000;
+  max-width: 300px;
+  padding: 20px;
+  margin-top: 100px;
+  font-weight: 700;
+}
+
+.about-box h2 {
+  margin-bottom: 10px;
+}
